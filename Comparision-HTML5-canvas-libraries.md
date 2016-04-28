@@ -10,6 +10,7 @@
 * http://paperjs.org/
     * Medium Github activity
 * http://fabricjs.com/
+    * Regular Github activity
 * http://www.createjs.com/easeljs
 
 # Commercial
